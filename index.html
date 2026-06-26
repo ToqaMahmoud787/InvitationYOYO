@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation M&Y</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="invit.css" />
+  
+</head>
+<body>
+
+  <!-- ============================================================
+       ENVELOPE OPENER ANIMATION (intro screen)
+       ============================================================ -->
+<!-- ============================================================
+     ENVELOPE OPENER ANIMATION (Classic Luxury Version)
+     ============================================================ -->
+<div class="envelope-screen" id="envelopeScreen" aria-hidden="true">
+  <div class="envelope-wrapper">
+    <p class="envelope-label">You are cordially invited to the wedding of</p>
+    <p class="envelope-from">Mahran &amp; Yomna</p>
+    
+    <div class="envelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body">
+        <div class="envelope-seal">
+          <span class="seal-icon">⚜</span> <!-- شعار كلاسيكي ملكي (Fleur-de-lis) أو حرفين M & Y -->
+        </div>
+      </div>
+    </div>
+    
+    <button class="envelope-open-btn" id="openEnvBtn" aria-label="Open invitation">
+      Open Invitation
+    </button>
+  </div>
+</div>
+
+  <!-- ============================================================
+       MAIN INVITATION WRAPPER
+       ============================================================ -->
+  <main class="invitation-wrapper hidden" id="invitationWrapper" role="main">
+
+    <!-- ── HERO / COVER ── -->
+    <section class="section section--cover fade-in" aria-label="Invitation cover">
+      <div class="card card--cover">
+        <div class="cover-couple-names">Mahran Said &amp; Yomna Mahmoud</div>
+
+        <div class="cover-title-block">
+          <h1 class="cover-title">Let's Get<br />Married</h1>
+          <div class="couple-photos">
+            <figure class="photo-figure">
+              <img src="images/WhatsApp Image 2026-06-26 at 3.21.55 PM.jpeg" alt="Adam as a child" class="photo-frame" />
+              <figcaption class="names">Mahran&Yomna</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <p class="cover-intro">
+          Something wonderful is about to happen in our lives. We would be so happy
+          to share this special day with the people who matter most to us — our
+          family and dearest friends. Please join us as we celebrate the beginning
+          of our forever.
+        </p>
+
+        <button class="btn btn--primary scroll-to-rsvp" aria-label="Scroll to RSVP form">
+          Leave a message ✨
+        </button>
+      </div>
+    </section>
+
+<!-- ── COUNTDOWN ── -->
+<div class="countdown">
+
+    <div class="time-box">
+        <span id="days">00</span>
+        <small>Days</small>
+    </div>
+
+    <span class="countdown-divider">•</span>
+
+    <div class="time-box">
+        <span id="hours">00</span>
+        <small>Hours</small>
+    </div>
+
+    <span class="countdown-divider">•</span>
+
+    <div class="time-box">
+        <span id="minutes">00</span>
+        <small>Minutes</small>
+    </div>
+
+
+
+
+</div>
+
+    <!-- ── LOCATION ── -->
+    <section class="section section--location fade-in" aria-label="Wedding location">
+      <div class="card">
+        <h2 class="section-title">Location</h2>
+        <h3 class="venue-name">Rehana Garden</h3>
+        <p class="venue-description">
+          An open-air wedding venue tucked among olive trees and warm string
+          lights, just outside the heart of Giza, Egypt.
+        </p>
+        <div class="venue-image-wrap">
+          <img
+            src="images/WhatsApp Image 2026-06-26 at 3.19.58 PM.jpeg"
+            alt="White Garden venue with string lights and draped ceremony arch"
+            class="venue-image"
+          />
+        </div>
+        <a
+          href="https://maps.app.goo.gl/4eRBC4eR3dRwJf3o6?g_st=aw"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--outline"
+        >
+          📍 Open in Google Maps
+        </a>
+      </div>
+    </section>
+
+ <!-- ── PROGRAM ── -->
+<!-- ── PROGRAM ── -->
+<section class="section section--program fade-in" aria-label="Wedding program">
+  <div class="card">
+    <h2 class="section-title">Program</h2>
+    <div class="dots-divider" aria-hidden="true"></div>
+
+    <ol class="program-list" role="list">
+      
+      <!-- 1. Guest Arrival (Camera SVG - Clean & Modern) -->
+      <li class="program-item">
+        <div class="program-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+            <circle cx="12" cy="13" r="4"/>
+          </svg>
+        </div>
+        <div class="program-details">
+          <time class="program-time" datetime="18:00">6:00 PM</time>
+          <h3 class="program-event">Guest Arrival</h3>
+          <p class="program-note">Bring your warmest smile and a heart full of joy.</p>
+        </div>
+      </li>
+
+      <!-- 2. Ceremony (Interlocking Wedding Rings - Elegant & Clear) -->
+      <li class="program-item">
+        <div class="program-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Ring 1 -->
+            <circle cx="8.5" cy="12" r="5" />
+            <!-- Ring 2 -->
+            <circle cx="15.5" cy="12" r="5" />
+            <!-- Sparkles/Diamond Accent -->
+            <path d="M8.5 7v-2M15.5 7v-2" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="program-details">
+          <time class="program-time" datetime="19:00">7:00 PM</time>
+          <h3 class="program-event">Ceremony</h3>
+          <p class="program-note">The moment we say I do — under string lights and stars.</p>
+        </div>
+      </li>
+
+      <!-- 3. Dinner (Toast / Clinking Glasses SVG) -->
+      <li class="program-item">
+        <div class="program-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Left Glass -->
+            <path d="M6 14a5 5 0 0 1-5-5V3h10v6a5 5 0 0 1-5 5zm0 0v6M3 20h6" />
+            <!-- Right Glass -->
+            <path d="M18 14a5 5 0 0 0 5-5V3H13v6a5 5 0 0 0 5 5zm0 0v6M15 20h6" />
+            <!-- Cheers Sparkle -->
+            <path d="M12 2v3M10 3.5l4 1" stroke-width="1.5" />
+          </svg>
+        </div>
+        <div class="program-details">
+          <time class="program-time" datetime="20:00">8:00 PM</time>
+          <h3 class="program-event">Dinner</h3>
+          <p class="program-note">A long table, candlelight, and food made with love.</p>
+        </div>
+      </li>
+
+      <!-- 4. Party (Elegant Wedding Cake SVG) -->
+      <li class="program-item">
+        <div class="program-icon" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Base/Stand -->
+            <path d="M3 21h18" />
+            <!-- Tier 1 (Bottom) -->
+            <path d="M5 21v-5h14v5" />
+            <!-- Tier 2 (Middle) -->
+            <path d="M7 16v-5h10v5" />
+            <!-- Tier 3 (Top) -->
+            <path d="M9 11V7h6v4" />
+            <!-- Heart Topper -->
+            <path d="M12 6c0 0-1.5-1-1.5-2a1.5 1.5 0 0 1 3 0c0 1-1.5 2-1.5 2z" stroke-width="1.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="program-details">
+          <time class="program-time" datetime="21:00">9:00 PM</time>
+          <h3 class="program-event">Party</h3>
+          <p class="program-note">Cake, dancing and celebrating until the night feels endless.</p>
+        </div>
+      </li>
+
+      <!-- 5. A Walk to Forever (Sparkling Hearts / New Beginning SVG) -->
+      <!-- نصيحة تصميمية: رسومات الأشخاص الكاملة في الـ SVG الصغير (32x32) غالباً بتطلع مشوشة ومش واضحة، البديل الأرقى والأوضح لمفهوم "Forever" هو قلوب متداخلة مع بريق ناعم -->
+      <li class="program-item">
+        <div class="program-icon" aria-hidden="true">
+     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 12c-2-2.67-5-4-7.5-2a3.5 3.5 0 0 0 0 5c2.5 2 5 .67 7.5-2z" />
+  <path d="M12 12c2 2.67 5 4 7.5 2a3.5 3.5 0 0 0 0-5c-2.5-2-5-.67-7.5 2z" />
+</svg>
+
+        </div>
+        <div class="program-details">
+          <time class="program-time" datetime="22:00">10:00 PM</time>
+          <h3 class="program-event">A Walk to Forever</h3>
+          <p class="program-note">Together, we take our first steps into forever, surrounded by the love of our family and friends.</p>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+
+    <!-- ── RSVP FORM ── -->
+    <section class="section section--rsvp fade-in" id="rsvpSection" aria-label="RSVP form">
+      <div class="card card--rsvp">
+        <h2 class="rsvp-heading">We can't wait<br />to see you</h2>
+        <p class="rsvp-subtext">
+          We'd be so happy to have you with us on our big day.<br />
+          Please let us know if you can make it.
+        </p>
+
+        <!-- RSVP Form -->
+        <div class="rsvp-form" id="rsvpForm" novalidate aria-label="RSVP Form">
+
+          <!-- Name -->
+          <div class="form-group" id="nameGroup">
+            <label class="form-label" for="guestName">Your name</label>
+            <input
+              type="text"
+              id="guestName"
+              name="guestName"
+              class="form-input"
+              placeholder=""
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="nameError"
+            />
+            <span class="form-error" id="nameError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Attendance -->
+          <div class="form-group" id="attendGroup">
+            <p class="form-label" id="attendLabel">Will you attend?</p>
+            <div class="attend-buttons" role="group" aria-labelledby="attendLabel">
+              <button
+                type="button"
+                class="attend-btn"
+                id="btnYes"
+                data-value="yes"
+                aria-pressed="false"
+              >
+                Yes, with joy
+              </button>
+              <button
+                type="button"
+                class="attend-btn"
+                id="btnNo"
+                data-value="no"
+                aria-pressed="false"
+              >
+                Sadly, no
+              </button>
+            </div>
+            <span class="form-error" id="attendError" role="alert" aria-live="polite"></span>
+          </div>
+
+          <!-- Note -->
+          <div class="form-group">
+            <label class="form-label" for="guestNote">A note for us <span class="optional">(optional)</span></label>
+            <textarea
+              id="guestNote"
+              name="guestNote"
+              class="form-textarea"
+              rows="4"
+              placeholder=""
+              aria-describedby="noteHint"
+            ></textarea>
+            <span class="sr-only" id="noteHint">Optional personal message to the couple</span>
+          </div>
+
+          <!-- Submit -->
+          <button type="button" class="btn btn--submit" id="submitBtn">
+            Send my RSVP ♡
+          </button>
+        </div>
+
+        <!-- Success State -->
+        <div class="rsvp-success hidden" id="rsvpSuccess" role="status" aria-live="polite">
+          <div class="success-icon" aria-hidden="true">♡</div>
+          <h3 class="success-title">Thank you!</h3>
+          <p class="success-message" id="successMessage"></p>
+          <button type="button" class="btn btn--outline success-reset" id="resetBtn">
+            Submit another response
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="site-footer" role="contentinfo">
+      <p class="footer-rings" aria-hidden="true">💍</p>
+      <p class="footer-names">Mahran &amp; Yomna</p>
+      <p class="footer-date">23 · 07 · 2026</p>
+    </footer>
+
+  </main>
+  <!-- عناصر أنيميشن الخلفية (الورود والقلوب) -->
+<div class="bg-animation-container">
+  <!-- يمكنك تكرار هذه العناصر أو توليدها بالـ JavaScript، وهنا نماذج جاهزة بالـ CSS -->
+  <span class="petal">🌸</span>
+  <span class="heart">💖</span>
+  <span class="petal">💕</span>
+  <span class="heart">💍</span>
+  <span class="petal">🌸</span>
+  <span class="heart">🌹</span>
+  <span class="petal">🌟</span>
+  <span class="heart">🌹</span>
+    <span class="petal">🌸</span>
+  <span class="heart">💮</span>
+  <span class="petal">💕</span>
+  <span class="heart">💍</span>
+  <span class="petal">🌸</span>
+  <span class="heart">🌹</span>
+  <span class="petal">🌟</span>
+  <span class="heart">🌹</span>
+    <span class="petal">🌸</span>
+  <span class="heart">💮</span>
+  <span class="petal">💕</span>
+  <span class="heart">💍</span>
+  <span class="petal">🌸</span>
+  <span class="heart">🌹</span>
+  <span class="petal">🌟</span>
+  <span class="heart">🌹</span>
+    <span class="petal">🌸</span>
+  <span class="heart">💮</span>
+  <span class="petal">💕</span>
+  <span class="heart">💍</span>
+  <span class="petal">🌸</span>
+  <span class="heart">🌹</span>
+  <span class="petal">🌟</span>
+  <span class="heart">🌹</span>
+</div>
+
+  <script src="invit.js"></script>
+</body>
+</html>
