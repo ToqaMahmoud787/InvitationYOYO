@@ -350,7 +350,7 @@ resetBtn.addEventListener('click', () => {
   // Focus name input
   guestNameInput.focus();
 });
-const weddingDate = new Date("July 23, 2026 18:00:00").getTime();
+const weddingDate = new Date("September 12, 2026 18:00:00").getTime();
 
 function updateCountdown() {
 
