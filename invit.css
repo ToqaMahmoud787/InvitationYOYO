@@ -405,6 +405,65 @@ body {
 }
 
 /* ============================================================
+   SAVE THE DATE SECTION
+   ============================================================ */
+.card--savedate {
+  padding: var(--sp-xl) var(--sp-lg);
+}
+
+.save-date-label {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--clr-text-muted);
+  margin-bottom: var(--sp-lg);
+}
+
+.save-date-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-lg);
+  margin-bottom: var(--sp-md);
+  flex-wrap: wrap;
+}
+
+.save-date-day {
+  font-family: var(--font-display);
+  font-size: 3.4rem;
+  font-weight: 700;
+  color: var(--clr-brown-dark);
+  line-height: 1;
+  border: 1px solid var(--clr-brown-dark);
+  border-radius: var(--radius-md);
+  padding: var(--sp-sm) var(--sp-lg);
+}
+
+.save-date-month-year {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+}
+
+.save-date-month {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--clr-brown-dark);
+}
+
+.save-date-year {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  color: var(--clr-text-muted);
+}
+
+/* ============================================================
    BUTTONS
    ============================================================ */
 .btn {
